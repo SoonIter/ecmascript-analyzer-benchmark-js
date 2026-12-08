@@ -5,13 +5,13 @@
   </style>
   <text x="105" y="11" text-anchor="end">Yuku</text>
   <rect x="115" y="0" width="36" height="22" rx="4" fill="#FF6B35"/>
-  <text x="159" y="11">62.2 ms</text>
+  <text x="159" y="11">48.3 ms</text>
   <text x="105" y="41" text-anchor="end">TypeScript</text>
-  <rect x="115" y="30" width="281" height="22" rx="4" fill="#3A86FF"/>
-  <text x="404" y="41">483 ms</text>
-  <text class="ratio" x="388" y="41" text-anchor="end">7.77×</text>
+  <rect x="115" y="30" width="288" height="22" rx="4" fill="#3A86FF"/>
+  <text x="411" y="41">384 ms</text>
+  <text class="ratio" x="395" y="41" text-anchor="end">7.94×</text>
   <text x="105" y="71" text-anchor="end">typescript-eslint</text>
   <rect x="115" y="60" width="445" height="22" rx="4" fill="#7209B7"/>
-  <text x="568" y="71">765 ms</text>
+  <text x="568" y="71">593 ms</text>
   <text class="ratio" x="552" y="71" text-anchor="end">12.3×</text>
 </svg>
