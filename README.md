@@ -8,23 +8,23 @@ Median time to analyze a whole codebase. The fastest in each row is bold, and ev
 
 | | Files | Yuku | TypeScript | typescript-eslint |
 |---|---:|---|---|---|
-| [TypeScript compiler](#typescript-compiler) | 77 | **119 ms** | 827 ms · 6.94× | 1,417 ms · 11.9× |
-| [Excalidraw](#excalidraw) | 618 | **94.9 ms** | 735 ms · 7.74× | 1,139 ms · 12.0× |
-| [three.js](#threejs) | 755 | **53.1 ms** | 492 ms · 9.27× | 579 ms · 10.9× |
-| [Vue](#vue) | 473 | **62.2 ms** | 483 ms · 7.77× | 765 ms · 12.3× |
-| [Zod](#zod) | 332 | **42.7 ms** | 332 ms · 7.77× | 641 ms · 15.0× |
-| [date-fns](#date-fns) | 1,643 | **49.7 ms** | 438 ms · 8.81× | 428 ms · 8.61× |
-| [Svelte](#svelte) | 416 | **28.2 ms** | 298 ms · 10.6× | 317 ms · 11.2× |
-| [Preact](#preact) | 33 | **2.3 ms** | 29.7 ms · 13.0× | 54.8 ms · 23.9× |
+| [TypeScript compiler](#typescript-compiler) | 77 | **93.8 ms** | 668 ms · 7.12× | 1,026 ms · 10.9× |
+| [Excalidraw](#excalidraw) | 618 | **73.7 ms** | 580 ms · 7.86× | 869 ms · 11.8× |
+| [three.js](#threejs) | 755 | **42.4 ms** | 437 ms · 10.3× | 477 ms · 11.2× |
+| [Vue](#vue) | 473 | **52.0 ms** | 432 ms · 8.30× | 621 ms · 11.9× |
+| [Zod](#zod) | 332 | **34.1 ms** | 283 ms · 8.30× | 531 ms · 15.6× |
+| [date-fns](#date-fns) | 1,643 | **43.0 ms** | 429 ms · 9.98× | 352 ms · 8.19× |
+| [Svelte](#svelte) | 416 | **23.5 ms** | 280 ms · 11.9× | 266 ms · 11.3× |
+| [Preact](#preact) | 33 | **2.0 ms** | 26.2 ms · 12.8× | 42.0 ms · 20.6× |
 
 On single files:
 
 | | Files | Yuku | TypeScript | typescript-eslint |
 |---|---:|---|---|---|
-| [typescript.js](#typescriptjs) | 1 | **90.4 ms** | 793 ms · 8.76× | 1,297 ms · 14.3× |
-| [checker.ts](#checkerts) | 1 | **30.3 ms** | 280 ms · 9.23× | 433 ms · 14.3× |
-| [lib.dom.d.ts](#libdomdts) | 1 | **7.4 ms** | 82.9 ms · 11.2× | 193 ms · 26.1× |
-| [react.js](#reactjs) | 1 | **0.34 ms** | 5.3 ms · 15.6× | 7.3 ms · 21.3× |
+| [typescript.js](#typescriptjs) | 1 | **74.6 ms** | 625 ms · 8.39× | 1,063 ms · 14.3× |
+| [checker.ts](#checkerts) | 1 | **24.9 ms** | 227 ms · 9.14× | 341 ms · 13.7× |
+| [lib.dom.d.ts](#libdomdts) | 1 | **6.1 ms** | 70.2 ms · 11.6× | 143 ms · 23.6× |
+| [react.js](#reactjs) | 1 | **0.27 ms** | 4.7 ms · 17.7× | 5.9 ms · 22.1× |
 
 ## Projects
 
@@ -36,9 +36,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **119 ms** | **±2.01%** | **115 ms** | **203 ms** | **baseline** |
-| TypeScript | 827 ms | ±0.53% | 804 ms | 1,052 ms | 6.94× slower |
-| typescript-eslint | 1,417 ms | ±4.07% | 1,277 ms | 4,500 ms | 11.9× slower |
+| **Yuku** | **93.8 ms** | **±1.27%** | **88.2 ms** | **150 ms** | **baseline** |
+| TypeScript | 668 ms | ±1.70% | 622 ms | 897 ms | 7.12× slower |
+| typescript-eslint | 1,026 ms | ±1.68% | 907 ms | 1,339 ms | 10.9× slower |
 
 ### [Excalidraw](https://github.com/excalidraw/excalidraw/tree/1919728724a1b71af73cb7e6d2d1a418a1415b1c)
 
@@ -48,9 +48,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **94.9 ms** | **±3.55%** | **82.9 ms** | **357 ms** | **baseline** |
-| TypeScript | 735 ms | ±2.28% | 659 ms | 3,270 ms | 7.74× slower |
-| typescript-eslint | 1,139 ms | ±1.53% | 1,066 ms | 1,471 ms | 12.0× slower |
+| **Yuku** | **73.7 ms** | **±1.31%** | **65.4 ms** | **194 ms** | **baseline** |
+| TypeScript | 580 ms | ±2.20% | 539 ms | 891 ms | 7.86× slower |
+| typescript-eslint | 869 ms | ±1.50% | 795 ms | 1,142 ms | 11.8× slower |
 
 ### [three.js](https://github.com/mrdoob/three.js/tree/157f0885b8428b5ffe8f6f7309b2d6f59faa1497)
 
@@ -60,9 +60,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **53.1 ms** | **±2.03%** | **38.2 ms** | **120 ms** | **baseline** |
-| TypeScript | 492 ms | ±2.04% | 464 ms | 965 ms | 9.27× slower |
-| typescript-eslint | 579 ms | ±1.47% | 543 ms | 867 ms | 10.9× slower |
+| **Yuku** | **42.4 ms** | **±2.03%** | **31.9 ms** | **87.7 ms** | **baseline** |
+| TypeScript | 437 ms | ±1.51% | 399 ms | 555 ms | 10.3× slower |
+| typescript-eslint | 477 ms | ±1.58% | 421 ms | 623 ms | 11.2× slower |
 
 ### [Vue](https://github.com/vuejs/core/tree/4ab865a848a1da3d10fb674f857e5fff13094644)
 
@@ -72,9 +72,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **62.2 ms** | **±1.12%** | **59.2 ms** | **135 ms** | **baseline** |
-| TypeScript | 483 ms | ±1.49% | 459 ms | 687 ms | 7.77× slower |
-| typescript-eslint | 765 ms | ±1.20% | 737 ms | 986 ms | 12.3× slower |
+| **Yuku** | **52.0 ms** | **±1.13%** | **48.6 ms** | **76.2 ms** | **baseline** |
+| TypeScript | 432 ms | ±1.32% | 408 ms | 591 ms | 8.30× slower |
+| typescript-eslint | 621 ms | ±1.74% | 579 ms | 863 ms | 11.9× slower |
 
 ### [Zod](https://github.com/colinhacks/zod/tree/004d800c9e3cd4c79930f55aa4ad080225b22efd)
 
@@ -84,9 +84,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **42.7 ms** | **±1.83%** | **33.2 ms** | **70.6 ms** | **baseline** |
-| TypeScript | 332 ms | ±0.97% | 310 ms | 420 ms | 7.77× slower |
-| typescript-eslint | 641 ms | ±1.36% | 607 ms | 1,200 ms | 15.0× slower |
+| **Yuku** | **34.1 ms** | **±1.08%** | **28.1 ms** | **55.0 ms** | **baseline** |
+| TypeScript | 283 ms | ±1.71% | 258 ms | 389 ms | 8.30× slower |
+| typescript-eslint | 531 ms | ±1.45% | 490 ms | 651 ms | 15.6× slower |
 
 ### [date-fns](https://github.com/date-fns/date-fns/tree/717ce0a807ea4c6b540d015b5c408723175b2838)
 
@@ -96,9 +96,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **49.7 ms** | **±3.46%** | **43.0 ms** | **205 ms** | **baseline** |
-| typescript-eslint | 428 ms | ±1.04% | 412 ms | 670 ms | 8.61× slower |
-| TypeScript | 438 ms | ±1.15% | 408 ms | 3,463 ms | 8.81× slower |
+| **Yuku** | **43.0 ms** | **±1.68%** | **31.7 ms** | **65.6 ms** | **baseline** |
+| typescript-eslint | 352 ms | ±1.11% | 332 ms | 454 ms | 8.19× slower |
+| TypeScript | 429 ms | ±1.46% | 393 ms | 541 ms | 9.98× slower |
 
 ### [Svelte](https://github.com/sveltejs/svelte/tree/020242d6bef059df9ae8c13dc8dbff4c9b31e0ff)
 
@@ -108,9 +108,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **28.2 ms** | **±1.81%** | **21.4 ms** | **88.8 ms** | **baseline** |
-| TypeScript | 298 ms | ±1.46% | 279 ms | 412 ms | 10.6× slower |
-| typescript-eslint | 317 ms | ±1.46% | 303 ms | 453 ms | 11.2× slower |
+| **Yuku** | **23.5 ms** | **±1.45%** | **17.7 ms** | **43.9 ms** | **baseline** |
+| typescript-eslint | 266 ms | ±1.45% | 245 ms | 329 ms | 11.3× slower |
+| TypeScript | 280 ms | ±1.44% | 260 ms | 397 ms | 11.9× slower |
 
 ### [Preact](https://github.com/preactjs/preact/tree/3fcc391adc243d479ab10b4cf70fa609708c9348)
 
@@ -120,9 +120,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **2.3 ms** | **±0.82%** | **2.2 ms** | **47.3 ms** | **baseline** |
-| TypeScript | 29.7 ms | ±1.16% | 27.3 ms | 74.3 ms | 13.0× slower |
-| typescript-eslint | 54.8 ms | ±2.72% | 48.2 ms | 326 ms | 23.9× slower |
+| **Yuku** | **2.0 ms** | **±1.03%** | **1.7 ms** | **9.1 ms** | **baseline** |
+| TypeScript | 26.2 ms | ±0.67% | 24.2 ms | 60.8 ms | 12.8× slower |
+| typescript-eslint | 42.0 ms | ±0.81% | 36.9 ms | 60.3 ms | 20.6× slower |
 
 ## Single files
 
@@ -134,9 +134,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **90.4 ms** | **±3.80%** | **70.0 ms** | **197 ms** | **baseline** |
-| TypeScript | 793 ms | ±1.55% | 756 ms | 1,577 ms | 8.76× slower |
-| typescript-eslint | 1,297 ms | ±0.88% | 1,233 ms | 1,524 ms | 14.3× slower |
+| **Yuku** | **74.6 ms** | **±2.61%** | **56.6 ms** | **107 ms** | **baseline** |
+| TypeScript | 625 ms | ±0.97% | 603 ms | 738 ms | 8.39× slower |
+| typescript-eslint | 1,063 ms | ±1.27% | 977 ms | 1,379 ms | 14.3× slower |
 
 ### [checker.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/checker.ts)
 
@@ -146,9 +146,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **30.3 ms** | **±2.39%** | **25.8 ms** | **90.9 ms** | **baseline** |
-| TypeScript | 280 ms | ±0.84% | 264 ms | 357 ms | 9.23× slower |
-| typescript-eslint | 433 ms | ±1.15% | 409 ms | 572 ms | 14.3× slower |
+| **Yuku** | **24.9 ms** | **±2.04%** | **19.8 ms** | **44.5 ms** | **baseline** |
+| TypeScript | 227 ms | ±1.03% | 212 ms | 365 ms | 9.14× slower |
+| typescript-eslint | 341 ms | ±1.39% | 317 ms | 484 ms | 13.7× slower |
 
 ### [lib.dom.d.ts](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/lib.dom.d.ts)
 
@@ -158,9 +158,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **7.4 ms** | **±1.90%** | **6.6 ms** | **56.4 ms** | **baseline** |
-| TypeScript | 82.9 ms | ±0.74% | 78.3 ms | 229 ms | 11.2× slower |
-| typescript-eslint | 193 ms | ±2.59% | 174 ms | 361 ms | 26.1× slower |
+| **Yuku** | **6.1 ms** | **±1.47%** | **5.1 ms** | **16.2 ms** | **baseline** |
+| TypeScript | 70.2 ms | ±0.75% | 65.3 ms | 91.8 ms | 11.6× slower |
+| typescript-eslint | 143 ms | ±1.18% | 132 ms | 171 ms | 23.6× slower |
 
 ### [react.js](https://raw.githubusercontent.com/yuku-toolchain/parser-benchmark-files/refs/heads/main/react.js)
 
@@ -170,9 +170,9 @@ On single files:
 
 | Analyzer | Median | RME | Min | Max | Relative |
 |----------|--------|-----|-----|-----|----------|
-| **Yuku** | **0.34 ms** | **±0.65%** | **0.33 ms** | **23.0 ms** | **baseline** |
-| TypeScript | 5.3 ms | ±2.13% | 5.0 ms | 81.2 ms | 15.6× slower |
-| typescript-eslint | 7.3 ms | ±1.59% | 6.8 ms | 74.4 ms | 21.3× slower |
+| **Yuku** | **0.27 ms** | **±0.16%** | **0.24 ms** | **3.4 ms** | **baseline** |
+| TypeScript | 4.7 ms | ±0.74% | 4.2 ms | 35.9 ms | 17.7× slower |
+| typescript-eslint | 5.9 ms | ±0.95% | 5.3 ms | 16.0 ms | 22.1× slower |
 
 ## Analyzers
 
@@ -206,10 +206,10 @@ Every analyzer × codebase runs in its own freshly spawned Node.js process, so J
 | Property | Value |
 |----------|-------|
 | OS | macOS 25.6.0 (arm64) |
-| CPU | Apple M3 |
-| Cores | 8 |
-| Memory | 16 GB |
-| Runtime | Node.js v24.14.1 |
+| CPU | Apple M5 Max |
+| Cores | 18 |
+| Memory | 64 GB |
+| Runtime | Node.js v24.20.0 |
 
 ## Run the benchmarks
 
