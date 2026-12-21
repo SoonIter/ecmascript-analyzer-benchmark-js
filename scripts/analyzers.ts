@@ -1,5 +1,5 @@
 import { posix } from "node:path";
-import type { FileSystem } from "typescript-7/unstable/fs";
+import { serverFS, type FileSystemCallbacks } from "typescript-7/fs";
 import type { Dataset, SourceFile } from "./datasets.ts";
 import { link, type Resolver } from "./link.ts";
 
@@ -64,9 +64,9 @@ export const ANALYZERS: Analyzer[] = [
     url: "https://github.com/microsoft/typescript-go",
     color: "#3A86FF",
     async open(dataset) {
-      const { API } = await import("typescript-7/unstable/sync");
-      const { SyntaxKind } = await import("typescript-7/unstable/ast");
-      const collect = referenceCollector<import("typescript-7/unstable/ast").Node>(SyntaxKind);
+      const { API } = await import("typescript-7/sync");
+      const { SyntaxKind } = await import("typescript-7/ast");
+      const collect = referenceCollector<import("typescript-7/ast").Node>(SyntaxKind);
       const { files, fileSystem, index } = memoryFileSystem();
       const api = new API({ cwd: "/", fs: fileSystem });
       let run = 0;
@@ -89,8 +89,8 @@ export const ANALYZERS: Analyzer[] = [
           files.set(config, JSON.stringify({ compilerOptions, files: paths }));
           index();
 
-          const snapshot = api.updateSnapshot({ openProjects: [config] });
-          const { program, checker } = snapshot.getProject(config)!;
+          const snapshot = api.createSnapshot({ openProjects: [config] });
+          const { program, checker } = snapshot.getConfiguredProject(config)!;
           for (const path of paths) {
             const { references, aliases } = collect(program.getSourceFile(path)!);
             if (references.length > 0) checker.getSymbolAtLocation(references);
@@ -100,7 +100,7 @@ export const ANALYZERS: Analyzer[] = [
             }
           }
 
-          api.updateSnapshot({ closeProjects: [config] });
+          api.createSnapshot({ closeProjects: [config] }).dispose();
           snapshot.dispose();
           for (const path of paths) files.delete(path);
           files.delete(config);
@@ -288,12 +288,18 @@ function memoryFileSystem() {
   const files = new Map<string, string>();
   let directories = new Map<string, Directory>();
   const trim = (name: string) => (name.length > 1 && name.endsWith("/") ? name.slice(0, -1) : name);
-  const fileSystem: FileSystem = {
-    readFile: (name) => files.get(name) ?? null,
+  const fileSystem: FileSystemCallbacks = {
+    readFile: (name) => files.get(name),
     fileExists: (name) => files.has(name),
     directoryExists: (name) => directories.has(trim(name)),
-    getAccessibleEntries: (name) => directories.get(trim(name)) ?? { files: [], directories: [] },
+    getAccessibleEntries: (name) => ({
+      ...(directories.get(trim(name)) ?? { files: [], directories: [] }),
+      symlinks: undefined,
+    }),
     realpath: (name) => name,
+    stat: serverFS.fakeStat,
+    writeFile: serverFS.error,
+    removeFile: serverFS.error,
   };
   return {
     files,

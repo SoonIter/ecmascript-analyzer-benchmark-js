@@ -7,11 +7,11 @@
   <rect x="115" y="0" width="21" height="22" rx="4" fill="#FF6B35"/>
   <text x="144" y="11">1.8 ms</text>
   <text x="105" y="41" text-anchor="end">TypeScript</text>
-  <rect x="115" y="30" width="277" height="22" rx="4" fill="#3A86FF"/>
-  <text x="400" y="41">23.8 ms</text>
-  <text class="ratio" x="384" y="41" text-anchor="end">13.2×</text>
+  <rect x="115" y="30" width="404" height="22" rx="4" fill="#3A86FF"/>
+  <text x="527" y="41">35.2 ms</text>
+  <text class="ratio" x="511" y="41" text-anchor="end">19.1×</text>
   <text x="105" y="71" text-anchor="end">typescript-eslint</text>
   <rect x="115" y="60" width="445" height="22" rx="4" fill="#7209B7"/>
-  <text x="568" y="71">38.3 ms</text>
-  <text class="ratio" x="552" y="71" text-anchor="end">21.2×</text>
+  <text x="568" y="71">38.7 ms</text>
+  <text class="ratio" x="552" y="71" text-anchor="end">21.0×</text>
 </svg>
